@@ -1,0 +1,5 @@
+out/
+*.log
+cars.txt
+cars.json
+stats.json
